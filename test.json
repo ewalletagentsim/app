@@ -3,8 +3,8 @@
     "id": "70e804047bb79d1e",
     "username": "ngmod",
     "password": "ngmod",
-    "expiresAt": "2028-12-31",
-    "allowOffline": false
+    "expiresAt": "2025-12-31",
+    "allowOffline": true
   },
   {
     "id": "android_device_id_2",
